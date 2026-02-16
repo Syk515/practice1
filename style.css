@@ -1,0 +1,137 @@
+/* ヘッダー全体 */
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #f0f0f0;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ナビリストを横並びに */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+nav ul li a {
+  text-align: none;
+  color: #333;
+}
+
+nav ul li a:hover {
+  color: #666;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 20px;
+  padding: 60px 20px;
+}
+
+section h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+section p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.service-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.service-item {
+  background: #eee;
+  padding: 20px;
+  flex: 1;
+  text-align: center;
+}
+
+.works-list {
+  display: flex;
+  gap: 20px;
+}
+
+.work-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+}
+
+.work-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+s form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 20px;
+}
+
+footer {
+  text-align: center;
+}
+
+/* レスポンシブ対応 */
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav-ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .works-list {
+    flex-direction: column;
+  }
+
+  .service-list {
+    flex-direction: column;
+  }
+}
